@@ -1,0 +1,45 @@
+{
+  "name": "playz-temp-voice",
+  "version": "1.0.0",
+  "description": "Lightweight, self-hosted Discord bot for temporary voice channels with per-room music bot control and native SQLite persistence",
+  "license": "MIT",
+  "homepage": "https://github.com/WiltonGabriel/playz-temp-voice#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WiltonGabriel/playz-temp-voice.git"
+  },
+  "bugs": {
+    "url": "https://github.com/WiltonGabriel/playz-temp-voice/issues"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "keywords": [
+    "discord",
+    "discord-js",
+    "temp-voice",
+    "join-to-create",
+    "voice-channels",
+    "sqlite",
+    "docker",
+    "typescript"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}

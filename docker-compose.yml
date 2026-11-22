@@ -1,0 +1,13 @@
+services:
+  bot:
+    image: playz-temp-voice:latest
+    build: .
+    container_name: playz-temp-voice
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - playz_data:/app/data
+
+volumes:
+  playz_data:

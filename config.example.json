@@ -1,0 +1,13 @@
+{
+  "guildId": "YOUR_DISCORD_SERVER_ID",
+  "tempVoice": {
+    "joinToCreateChannelId": "YOUR_CREATE_ROOM_VOICE_CHANNEL_ID",
+    "memberRoleId": null,
+    "musicBotRoleId": null,
+    "musicBotIds": [
+      "MUSIC_BOT_1_USER_ID",
+      "MUSIC_BOT_2_USER_ID"
+    ],
+    "namePrefix": "│"
+  }
+}

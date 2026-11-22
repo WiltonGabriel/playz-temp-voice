@@ -1,0 +1,14 @@
+node_modules
+dist
+.git
+.github
+.env
+.env.*
+config.json
+data
+docs
+tests
+*.log
+README.md
+CONTRIBUTING.md
+SECURITY.md
