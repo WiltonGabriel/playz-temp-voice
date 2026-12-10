@@ -66,14 +66,22 @@ src/
 
 ### Docker (Recommended)
 
+Use the prebuilt multi-arch image (`linux/amd64` and `linux/arm64`) from GitHub Container Registry, or build locally with `docker compose up -d --build`:
+
 ```bash
 cp .env.example .env
 # Edit .env and set BOT_TOKEN=your_token_here
 
+# Prebuilt image:
+docker run -d --name playz-temp-voice --restart unless-stopped \
+  --env-file .env -v playz_data:/app/data \
+  ghcr.io/wiltongabriel/playz-temp-voice:latest
+
+# Or local build via Compose:
 docker compose up -d --build
 ```
 
-SQLite data is persisted automatically in the `playz_data` Docker volume.
+SQLite data is persisted automatically in `/app/data` (or the `playz_data` Docker volume).
 
 ### Local (Node.js >= 22)
 

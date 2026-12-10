@@ -9,6 +9,9 @@ COPY src ./src
 RUN npm run build && npm prune --omit=dev
 
 FROM node:22-alpine
+LABEL org.opencontainers.image.source="https://github.com/WiltonGabriel/playz-temp-voice" \
+      org.opencontainers.image.description="Lightweight Discord bot for temporary voice channels" \
+      org.opencontainers.image.licenses="MIT"
 WORKDIR /app
 ENV NODE_ENV=production
 ENV NODE_NO_WARNINGS=1
